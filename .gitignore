@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+receipts/
+*.png
+*.jpg
+console_shot.*
+dump_shot.*
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 本地配置（可能含个人路径）
+*.local.*
+tasks.local.json
