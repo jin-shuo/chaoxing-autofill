@@ -1,0 +1,35 @@
+# 证书与私钥（绝不能进仓库）
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.crt
+*.der
+*.mobileprovision
+*.provisionprofile
+
+# 安装包 / 第三方二进制 / ROM 包（属于再分发，别提交）
+*.ipa
+*.tipa
+*.nipa
+*.deb
+*.dylib
+*.nxt2c
+*.nxrom
+iPhoneOS*.sdk.zip
+sdk*.zip
+bootstrap.tar.zst
+
+# 本项目的私人记录（按需保留，别删这两行）
+_private/
+_draft/
+
+# 系统与编辑器垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
